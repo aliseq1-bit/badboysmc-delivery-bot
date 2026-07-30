@@ -1,0 +1,13 @@
+{
+  "name": "mc-delivery-bot",
+  "version": "1.0.0",
+  "description": "BadBoysMC delivery agent - polls shop queue and executes Minecraft commands via RCON",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "private": true
+}
